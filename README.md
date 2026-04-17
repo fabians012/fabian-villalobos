@@ -8,9 +8,8 @@ Me motiva aprender constantemente y transformar ideas en proyectos útiles, comb
 ---
 
 ## 🚀 En lo que estoy enfocado
-💻 Desarrollo web y software  
-🎮 Interés en desarrollo de videojuegos  
-📱 Creación de aplicaciones útiles y funcionales  
+💻 estructura de base de datos y algoritmos  
+🎮 Interésado en el desarrollo de videojuegos   
 📚 Aprendizaje continuo de nuevas tecnologías  
 
 ---
